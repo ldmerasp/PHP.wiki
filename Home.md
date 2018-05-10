@@ -1,0 +1,1 @@
+Šioje saugykloje yra keliami PHP sukurti failai, leidžiantys komunikuoti mūsų sukurtai programai su turima duomenų baze.
