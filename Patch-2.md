@@ -1,0 +1,1 @@
+* Pridėta galimybė išsaugoti vartotojo pasirinkimą išjungti ar įjungti raspberry pi prietaisą.
