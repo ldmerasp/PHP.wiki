@@ -1,0 +1,1 @@
+* Pridėta galimybė pakeisti duomenų bazėje saugomus vartotojo duomenis per programėlę
